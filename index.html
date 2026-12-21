@@ -128,6 +128,17 @@ a,button{ -webkit-tap-highlight-color:transparent; }
  .product-info .seller-line .quick-icon svg{width:10px!important;height:10px!important;min-width:10px!important;min-height:10px!important;max-width:10px!important;max-height:10px!important}
  .product-info .seller-line b{font-size:10px!important;line-height:12px!important}
 }
+
+/* Subtle moving shimmer on product frame, image divider, and verified-store mark */
+.product{position:relative;isolation:isolate}
+.product::after{content:"";position:absolute;inset:0;z-index:4;padding:1px;border-radius:inherit;pointer-events:none;background:linear-gradient(105deg,#c7c4d2 0%,#c7c4d2 34%,#b69aff 47%,#8bd8ff 53%,#c7c4d2 68%,#c7c4d2 100%);background-size:260% 100%;animation:axyBorderShimmer 6s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.product-art{position:relative}
+.product-art::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,#d7d3e2 0%,#d7d3e2 28%,#a98bfa 48%,#8bd8ff 54%,#d7d3e2 75%);background-size:220% 100%;animation:axyBorderShimmer 5s linear infinite;pointer-events:none}
+.verified-mark{border-radius:50%;filter:drop-shadow(0 0 2px #8b5cf655);animation:axyVerifiedGlow 3.2s ease-in-out infinite}
+@keyframes axyBorderShimmer{0%{background-position:100% 0}100%{background-position:-160% 0}}
+@keyframes axyVerifiedGlow{0%,100%{filter:drop-shadow(0 0 1px #8b5cf633)}50%{filter:drop-shadow(0 0 4px #8b5cf6aa) drop-shadow(0 0 5px #60a5fa66)}}
+@media(prefers-reduced-motion:reduce){.product::after,.product-art::after,.verified-mark{animation:none}}
+
 </style>
 </head>
 <body>
