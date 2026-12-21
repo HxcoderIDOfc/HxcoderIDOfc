@@ -85,6 +85,12 @@ a,button{ -webkit-tap-highlight-color:transparent; }
 .product-info .seller-line .verified-mark,.product-info .seller-line .quick-icon{display:inline-grid!important;place-items:center!important;position:static!important;transform:none!important;visibility:visible!important;opacity:1!important;width:15px!important;height:15px!important;min-width:15px!important;flex:0 0 15px!important;margin:0!important;padding:0!important}
 .product-info .seller-line .verified-mark svg,.product-info .seller-line .quick-icon svg{display:block!important;width:11px!important;height:11px!important;max-width:100%;max-height:100%}
 @media(max-width:600px){.product-info .seller-line{gap:5px!important;margin:7px 0 6px}.product-info .seller-avatar{width:19px!important;height:19px!important;min-width:19px!important;flex-basis:19px!important}.product-info .seller-line b{font-size:10px!important;line-height:17px!important}.product-info .seller-line .verified-mark,.product-info .seller-line .quick-icon{width:14px!important;height:14px!important;min-width:14px!important;flex-basis:14px!important}}
+
+/* Keep verification and flash icons immediately beside the store name */
+.product-info .seller-line{justify-content:flex-start!important;gap:5px!important}
+.product-info .seller-line b{flex:0 1 auto!important;width:auto!important;max-width:65%!important;min-width:0!important}
+.product-info .seller-line .verified-mark,.product-info .seller-line .quick-icon{flex:0 0 15px!important;margin-left:0!important}
+@media(max-width:600px){.product-info .seller-line{gap:4px!important}.product-info .seller-line b{max-width:65%!important}.product-info .seller-line .verified-mark,.product-info .seller-line .quick-icon{flex-basis:14px!important}}
 </style>
 </head>
 <body>
