@@ -105,6 +105,29 @@ a,button{ -webkit-tap-highlight-color:transparent; }
  .product-info .seller-line .verified-mark svg,
  .product-info .seller-line .quick-icon svg{width:11px!important;height:11px!important}
 }
+
+/* Final seller icon sizing: keep verification and Flash symbols square and undistorted */
+.product-info .seller-line .verified-mark,
+.product-info .seller-line .quick-icon{
+ width:14px!important;height:14px!important;min-width:14px!important;min-height:14px!important;
+ flex:0 0 14px!important;aspect-ratio:1/1!important;box-sizing:border-box!important;
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ padding:0!important;line-height:0!important;overflow:visible!important;
+}
+.product-info .seller-line .verified-mark svg,
+.product-info .seller-line .quick-icon svg{
+ display:block!important;width:14px!important;height:14px!important;
+ min-width:14px!important;min-height:14px!important;max-width:none!important;max-height:none!important;
+ flex:none!important;aspect-ratio:1/1!important;preserveAspectRatio:xMidYMid meet;
+}
+.product-info .seller-line b{font-size:11px!important;line-height:14px!important}
+@media(max-width:600px){
+ .product-info .seller-line .verified-mark,
+ .product-info .seller-line .quick-icon{width:13px!important;height:13px!important;min-width:13px!important;min-height:13px!important;flex-basis:13px!important}
+ .product-info .seller-line .verified-mark svg,
+ .product-info .seller-line .quick-icon svg{width:13px!important;height:13px!important;min-width:13px!important;min-height:13px!important}
+ .product-info .seller-line b{font-size:10px!important;line-height:13px!important}
+}
 </style>
 </head>
 <body>
