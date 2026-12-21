@@ -84,7 +84,8 @@ function showAuth(){
  layer.addEventListener('click',e=>{
   const target=e.target instanceof Element?e.target:null;
   if(target?.closest('[data-auth-back]')){layer.querySelector('#auth-title').textContent='Selamat datang di AxyStore!';layer.querySelector('.auth-box p').textContent='Masuk atau daftar akun untuk menikmati pengalaman belanja yang lebih lengkap.';layer.querySelector('.auth-actions').innerHTML='<button type="button" class="secondary" data-auth-choice="Masuk">Masuk</button><button type="button" data-auth-choice="Daftar">Daftar</button>';return}
-  if(target?.closest('[data-demo-login]')){localStorage.setItem('axystore_demo_session','1');closeAuth();route();return}\n  const choice=target?.closest('[data-auth-choice]');
+  if(target?.closest('[data-demo-login]')){localStorage.setItem('axystore_demo_session','1');closeAuth();route();return}
+  const choice=target?.closest('[data-auth-choice]');
   if(choice){layer.querySelector('#auth-title').textContent=choice.dataset.authChoice+' akun';layer.querySelector('.auth-box p').textContent='Fitur '+choice.dataset.authChoice.toLowerCase()+' akun AxyStore belum terhubung dan akan segera tersedia.';layer.querySelector('.auth-actions').innerHTML='<button type="button" data-auth-back>Kembali</button>'}
  });
 }
