@@ -42,6 +42,13 @@ a,button{ -webkit-tap-highlight-color:transparent; }
  .mobile-bottom a:nth-child(3) svg{flex:0 0 44px;width:44px;height:44px;padding:9px;border:3px solid #fff;border-radius:50%;background:linear-gradient(145deg,#2494ff,#1263df);box-shadow:0 4px 13px #1263df55;}
  .mobile-bottom a:nth-child(3) span{position:absolute;top:47px;left:50%;transform:translateX(-50%);display:block;color:#1263df;white-space:nowrap;font-size:10px;line-height:12px;font-weight:850;}
 }
+
+/* Remove the duplicate outer chat bubble; keep only the floating icon circle */
+@media(max-width:600px){
+ .mobile-bottom a:nth-child(3){background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;}
+ .mobile-bottom a:nth-child(3).active{background:transparent!important;box-shadow:none!important;}
+ .mobile-bottom a:nth-child(3) svg{display:block;}
+}
 </style>
 </head>
 <body>
