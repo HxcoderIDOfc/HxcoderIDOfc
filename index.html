@@ -148,6 +148,18 @@ a,button{ -webkit-tap-highlight-color:transparent; }
 .profile-menu-card .profile-logout{margin:10px 0 8px;width:100%}.profile-menu-card .profile-logout[hidden]{display:none}
 
 .profile-hero-large{min-height:142px;padding:30px 26px!important;border-radius:20px!important;display:flex;align-items:center;box-shadow:0 8px 24px #39216b12!important}.profile-hero-large .profile-row{width:100%;gap:20px}.profile-hero-large .profile-avatar{width:78px;height:78px;flex-basis:78px;border-radius:22px;font-size:32px}.profile-hero-large .profile-avatar svg{width:36px;height:36px}.profile-hero-large .profile-name{font-size:22px;letter-spacing:-.5px}.profile-hero-large .profile-whatsapp{font-size:14px;margin-top:7px}@media(max-width:600px){.profile-hero-large{min-height:128px;padding:24px 20px!important;border-radius:18px!important}.profile-hero-large .profile-avatar{width:68px;height:68px;flex-basis:68px}.profile-hero-large .profile-name{font-size:20px}.profile-hero-large .profile-whatsapp{font-size:13px}}
+
+/* AxyStore animated profile hero */
+.profile-hero-large{position:relative!important;isolation:isolate;overflow:hidden!important;color:#fff!important;background:linear-gradient(115deg,#241044,#4c2494,#7949d5,#30205e,#241044)!important;background-size:300% 300%!important;animation:axyProfileGradient 11s ease-in-out infinite!important;border:1px solid #ffffff20!important;box-shadow:0 12px 32px #39216b35, inset 0 1px 0 #ffffff25!important}
+.profile-hero-large:before{content:"";position:absolute;z-index:-1;inset:-60%;pointer-events:none;background:linear-gradient(105deg,transparent 38%,#ffffff0c 47%,#ffffff45 50%,#ffffff0c 53%,transparent 62%);transform:translateX(-55%) rotate(12deg);animation:axyProfileShine 6s ease-in-out infinite}
+.profile-hero-large:after{display:block!important;content:"";position:absolute;z-index:-1;width:210px;height:210px;right:-55px;top:-115px;border:1px solid #ffffff40;border-radius:50%;box-shadow:0 0 0 18px #ffffff0c,0 0 0 38px #ffffff0a,0 0 45px #c5a7ff55;animation:axyProfileOrb 8s ease-in-out infinite}
+.profile-hero-large .profile-avatar{background:linear-gradient(145deg,#ffffff38,#ffffff12)!important;border:1px solid #ffffff65!important;color:#fff!important;box-shadow:0 5px 18px #170b3540,inset 0 1px 0 #ffffff50!important;backdrop-filter:blur(8px)}
+.profile-hero-large .profile-name{color:#fff!important}.profile-hero-large .profile-whatsapp{color:#eee5ff!important}
+@keyframes axyProfileGradient{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes axyProfileShine{0%,15%{transform:translateX(-65%) rotate(12deg)}70%,100%{transform:translateX(65%) rotate(12deg)}}
+@keyframes axyProfileOrb{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-18px,16px) scale(1.12)}}
+@media(prefers-reduced-motion:reduce){.profile-hero-large,.profile-hero-large:before,.profile-hero-large:after{animation:none!important}}
+
 </style>
 </head>
 <body>
