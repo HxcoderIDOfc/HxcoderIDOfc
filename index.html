@@ -228,6 +228,18 @@ a,button{ -webkit-tap-highlight-color:transparent; }
   .is-admin-page .admin-panel>h2{margin-top:0!important;padding-top:0!important}
 }
 
+/* Align Chat, Settings and Withdrawals content with the Overview top edge */
+body.is-admin-page #page-view .admin-shell:has(.admin-panel[data-admin-panel="chats"].active) .admin-main,
+body.is-admin-page #page-view .admin-shell:has(.admin-panel[data-admin-panel="settings"].active) .admin-main,
+body.is-admin-page #page-view .admin-shell:has(.admin-panel[data-admin-panel="withdrawals"].active) .admin-main{padding-top:0!important;margin-top:-8px!important}
+body.is-admin-page #page-view .admin-panel[data-admin-panel="chats"].active,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="settings"].active,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="withdrawals"].active{margin-top:0!important;padding-top:0!important}
+body.is-admin-page #page-view .admin-panel[data-admin-panel="chats"]>h2,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="settings"]>h2,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="withdrawals"]>h2{margin-top:0!important;padding-top:0!important}
+body.is-admin-page #page-view .admin-panel[data-admin-panel="chats"] .admin-inbox,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="settings"] .admin-form{margin-top:0!important}
 /* Admin tabs: remove every top spacer from the page and tab content */
 body.is-admin-page main{padding-top:0!important}
 body.is-admin-page #page-view{padding-top:0!important;margin-top:0!important}
