@@ -91,6 +91,20 @@ a,button{ -webkit-tap-highlight-color:transparent; }
 .product-info .seller-line b{flex:0 1 auto!important;width:auto!important;max-width:65%!important;min-width:0!important}
 .product-info .seller-line .verified-mark,.product-info .seller-line .quick-icon{flex:0 0 15px!important;margin-left:0!important}
 @media(max-width:600px){.product-info .seller-line{gap:4px!important}.product-info .seller-line b{max-width:65%!important}.product-info .seller-line .verified-mark,.product-info .seller-line .quick-icon{flex-basis:14px!important}}
+
+/* Match verification and Flash icon size to the seller name */
+.product-info .seller-line b{font-size:12px!important;line-height:1.25!important}
+.product-info .seller-line .verified-mark,
+.product-info .seller-line .quick-icon{width:12px!important;height:12px!important;flex:0 0 12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+.product-info .seller-line .verified-mark svg,
+.product-info .seller-line .quick-icon svg{width:12px!important;height:12px!important;display:block!important;stroke-width:1.8!important}
+@media(max-width:600px){
+ .product-info .seller-line b{font-size:11px!important}
+ .product-info .seller-line .verified-mark,
+ .product-info .seller-line .quick-icon{width:11px!important;height:11px!important;flex-basis:11px!important}
+ .product-info .seller-line .verified-mark svg,
+ .product-info .seller-line .quick-icon svg{width:11px!important;height:11px!important}
+}
 </style>
 </head>
 <body>
