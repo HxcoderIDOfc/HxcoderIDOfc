@@ -240,13 +240,23 @@ body.is-admin-page #page-view .admin-panel[data-admin-panel="settings"]>h2,
 body.is-admin-page #page-view .admin-panel[data-admin-panel="withdrawals"]>h2{margin-top:0!important;padding-top:0!important}
 body.is-admin-page #page-view .admin-panel[data-admin-panel="chats"] .admin-inbox,
 body.is-admin-page #page-view .admin-panel[data-admin-panel="settings"] .admin-form{margin-top:0!important}
-/* Hard visual lift: these panels start lower because their first content has a heading/form wrapper */
+/* Samakan posisi atas seluruh tab admin non-ringkasan */
 body.is-admin-page #page-view .admin-panel[data-admin-panel="chats"].active,
 body.is-admin-page #page-view .admin-panel[data-admin-panel="settings"].active,
-body.is-admin-page #page-view .admin-panel[data-admin-panel="withdrawals"].active{position:relative!important;top:-78px!important;margin-bottom:-78px!important}
+body.is-admin-page #page-view .admin-panel[data-admin-panel="withdrawals"].active,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="catalog"].active,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="products"].active,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="subcategories"].active,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="orders"].active,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="reports"].active{position:relative!important;top:-78px!important;margin-bottom:-78px!important}
 body.is-admin-page #page-view .admin-panel[data-admin-panel="chats"].active>h2,
 body.is-admin-page #page-view .admin-panel[data-admin-panel="settings"].active>h2,
-body.is-admin-page #page-view .admin-panel[data-admin-panel="withdrawals"].active>h2{margin-top:0!important}
+body.is-admin-page #page-view .admin-panel[data-admin-panel="withdrawals"].active>h2,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="catalog"].active>h2,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="products"].active>h2,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="subcategories"].active>h2,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="orders"].active>h2,
+body.is-admin-page #page-view .admin-panel[data-admin-panel="reports"].active>h2{margin-top:0!important}
 /* Admin tabs: remove every top spacer from the page and tab content */
 body.is-admin-page main{padding-top:0!important}
 body.is-admin-page #page-view{padding-top:0!important;margin-top:0!important}
