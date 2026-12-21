@@ -50,6 +50,12 @@ a,button{ -webkit-tap-highlight-color:transparent; }
  .mobile-bottom a:nth-child(3) svg{display:block;}
 }
 
+
+/* Seller identity stays anchored to the left, not centered in the product card */
+.product-info{text-align:left}
+.seller-line{width:100%;justify-content:flex-start;text-align:left;margin-left:0;margin-right:0}
+.seller-line b{flex:0 1 auto;text-align:left}
+
 /* Compact seller row: store avatar, seller name, verified and flash icons */
 .seller-line{display:flex;align-items:center;gap:5px;min-width:0;margin:8px 0 7px;font-size:11px;line-height:16px;color:#343047}
 .seller-line b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px;line-height:16px;font-weight:850;color:#343047}
