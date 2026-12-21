@@ -179,6 +179,26 @@ a,button{ -webkit-tap-highlight-color:transparent; }
 .profile-wallet-grid{display:grid;grid-template-columns:1fr 1px 1fr;align-items:center;gap:14px}.profile-wallet-item{display:flex;align-items:center;gap:10px;min-width:0}.profile-wallet-item>div{display:flex;flex-direction:column;gap:4px}.profile-wallet-item small{font-size:10px;color:#81788f;font-weight:700}.profile-wallet-item strong{font-size:19px;color:#302044;font-weight:950;white-space:nowrap}.profile-wallet-item em{font-size:10px;font-style:normal;color:#8766c5}.profile-wallet-icon,.profile-wallet-coin{width:34px;height:34px;flex:0 0 34px;border-radius:11px;display:grid;place-items:center;background:#e9defb;color:#7445c0;font-size:13px;font-weight:950}.profile-wallet-coin{background:#fff0c9;color:#b77b16;font-size:19px}.profile-wallet-divider{height:38px;background:#ded3ef}
 @media(max-width:600px){.profile-wallet-card{padding:16px;border-radius:15px}.profile-wallet-grid{gap:9px}.profile-wallet-item{gap:7px}.profile-wallet-item strong{font-size:17px}.profile-wallet-item small{font-size:9px}.profile-wallet-icon,.profile-wallet-coin{width:30px;height:30px;flex-basis:30px}}
 
+
+/* Premium animated AxyStore wallet */
+.profile-wallet-card{isolation:isolate;border:1px solid transparent!important;background:linear-gradient(120deg,#fff 0%,#f5efff 38%,#ece2ff 72%,#fff7e8 100%) padding-box,linear-gradient(110deg,#9b72e8,#f4d58a,#a98af0,#6e45c3,#9b72e8) border-box!important;background-size:220% 220%,300% 300%!important;animation:axyWalletGradient 9s ease-in-out infinite,axyWalletEdge 8s linear infinite!important;box-shadow:0 8px 25px #6841a51c,0 0 20px #9b72e822,inset 0 1px 0 #fff!important}
+.profile-wallet-card:before{content:"";position:absolute;z-index:0;inset:-60% auto -60% -45%;width:38%;transform:rotate(18deg);background:linear-gradient(90deg,transparent,#ffffffb8,transparent);pointer-events:none;animation:axyWalletShine 6s ease-in-out infinite}
+.profile-wallet-card:after{z-index:0;animation:axyWalletOrb 7s ease-in-out infinite}
+.profile-wallet-head,.profile-wallet-grid{position:relative;z-index:1}
+.profile-wallet-mark{animation:axyWalletMark 4s ease-in-out infinite;box-shadow:0 0 0 4px #8c62d51a,0 5px 14px #7041c644}
+.profile-wallet-coin{animation:axyCoinPulse 3s ease-in-out infinite;box-shadow:0 0 0 0 #e8b94b44}
+.profile-wallet-icon{box-shadow:inset 0 0 0 1px #ffffffa6}
+.profile-whatsapp{display:flex!important;align-items:center!important;gap:7px!important}
+.profile-hero-large .profile-whatsapp svg{display:inline-block!important;visibility:visible!important;opacity:1!important;width:15px!important;height:15px!important;min-width:15px!important;flex:0 0 15px!important;color:#35df80!important;fill:currentColor!important;vertical-align:middle!important}
+.profile-hero-large .profile-whatsapp svg path{fill:currentColor!important}
+@keyframes axyWalletGradient{0%,100%{background-position:0% 50%,0% 50%}50%{background-position:100% 50%,100% 50%}}
+@keyframes axyWalletEdge{0%{background-position:0 0,0% 50%}100%{background-position:0 0,300% 50%}}
+@keyframes axyWalletShine{0%,12%{left:-45%;opacity:0}35%{opacity:.8}70%,100%{left:130%;opacity:0}}
+@keyframes axyWalletOrb{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-14px,12px) scale(1.1)}}
+@keyframes axyWalletMark{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-3px) rotate(4deg)}}
+@keyframes axyCoinPulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 #e8b94b00}50%{transform:scale(1.08);box-shadow:0 0 0 7px #e8b94b18}}
+@media(prefers-reduced-motion:reduce){.profile-wallet-card,.profile-wallet-card:before,.profile-wallet-card:after,.profile-wallet-mark,.profile-wallet-coin{animation:none!important}}
+
 </style>
 </head>
 <body>
