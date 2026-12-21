@@ -160,6 +160,15 @@ a,button{ -webkit-tap-highlight-color:transparent; }
 @keyframes axyProfileOrb{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-18px,16px) scale(1.12)}}
 @media(prefers-reduced-motion:reduce){.profile-hero-large,.profile-hero-large:before,.profile-hero-large:after{animation:none!important}}
 
+
+/* Animated neon edge and soft color bloom */
+.profile-hero-large{border:1px solid transparent!important;background:linear-gradient(115deg,#241044,#4c2494,#7949d5,#30205e,#241044) padding-box,linear-gradient(120deg,#c9a7ff,#ffffff,#8e5cff,#d9c5ff,#c9a7ff) border-box!important;background-size:300% 300%,300% 300%!important;animation:axyProfileGradient 11s ease-in-out infinite,axyProfileBorder 7s linear infinite!important}
+.profile-hero-large .profile-row{position:relative;z-index:2}
+.profile-hero-large .profile-identity:after{content:"";display:block;width:54px;height:3px;margin-top:11px;border-radius:8px;background:linear-gradient(90deg,#fff,#c5a2ff,transparent);background-size:200% 100%;animation:axyProfileAccent 3s ease-in-out infinite}
+.profile-hero-large{box-shadow:0 0 0 1px #a77aff22,0 10px 30px #54299c40,0 0 24px #9562f044,inset 0 1px 0 #ffffff30!important}
+@keyframes axyProfileBorder{0%{background-position:0% 50%,0% 50%}100%{background-position:100% 50%,300% 50%}}
+@keyframes axyProfileAccent{0%,100%{background-position:0% 50%;opacity:.65;width:38px}50%{background-position:100% 50%;opacity:1;width:76px}}
+
 </style>
 </head>
 <body>
