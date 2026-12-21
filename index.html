@@ -228,12 +228,14 @@ a,button{ -webkit-tap-highlight-color:transparent; }
   .is-admin-page .admin-panel>h2{margin-top:0!important;padding-top:0!important}
 }
 
-/* Remove the real vertical gap: it comes from the outer main wrapper */
+/* Admin tabs: remove every top spacer from the page and tab content */
 body.is-admin-page main{padding-top:0!important}
 body.is-admin-page #page-view{padding-top:0!important;margin-top:0!important}
 body.is-admin-page .admin-shell{padding-top:0!important;margin-top:0!important}
-body.is-admin-page .admin-main,
-body.is-admin-page .admin-panel{margin-top:0!important}
+body.is-admin-page .admin-main{padding-top:0!important;margin-top:0!important}
+body.is-admin-page .admin-panel{padding-top:0!important;margin-top:0!important}
+body.is-admin-page .admin-panel>h2{margin-top:0!important;padding-top:0!important}
+body.is-admin-page .admin-panel>.admin-stats:first-child{margin-top:0!important}
 </style>
 </head>
 <body>
